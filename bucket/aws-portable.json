@@ -1,12 +1,12 @@
 {
-    "version": "2.43.7",
+    "version": "2.44.0",
     "description": "Portable build of AWS CLI v2 extracted from the official MSI package.",
     "homepage": "https://github.com/sunfkny/aws-cli-v2-windows-portable",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sunfkny/aws-cli-v2-windows-portable/releases/download/v2.43.7/aws-cli-v2-windows-portable-2.43.7.7z",
-            "hash": "5574730f408f7014cc1efa30254e663b565353a126d9bfd3f08f463b2803a5fe"
+            "url": "https://github.com/sunfkny/aws-cli-v2-windows-portable/releases/download/v2.44.0/aws-cli-v2-windows-portable-2.44.0.7z",
+            "hash": "1412a2c6ebd499da9fb88aff34e9e1b8c590c0950dcba815cc61d1b83de115f7"
         }
     },
     "bin": [
